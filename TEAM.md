@@ -1,27 +1,16 @@
-# LAB 21 · Nhóm
+# LAB 21 · Cá nhân
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên: Võ Thanh Huy · Lớp: L3B
+Repo: K5-L3B-Track3-Day21-VoThanhHuy-2A202603879-LoRASFT
 
-| STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
+| STT | Họ và tên | MSSV | Vai trò |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Võ Thanh Huy | 2A202603879 | Thực hiện bài cá nhân |
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+## VoThanhHuy-2A202603879
 
-# Cá nhân
-
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
-
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4.
+- Đã làm gì: Chạy mask audit, train LoRA, so sánh base với adapter,
+  kiểm tra regression SQL và đánh giá lại các bản GGUF sau export.
+  Hoàn thiện báo cáo và sao lưu kết quả với hỗ trợ của ChatGPT/Codex.
+- Đóng góp: 100%.
